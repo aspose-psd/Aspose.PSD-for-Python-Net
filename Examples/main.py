@@ -36,9 +36,19 @@ from releases.Release_26_06_Tests import Release_26_06_Tests
 from releases.Release_26_07_Tests import Release_26_07_Tests
 from releases.Release_26_08_Tests import Release_26_08_Tests
 from releases.Release_26_09_Tests import Release_26_09_Tests
+from releases.Release_26_10_Tests import Release_26_10_Tests
+from releases.Release_26_11_Tests import Release_26_11_Tests
+
 from showcases.Showcases import Showcases
 
 def run_releases_tests():
+
+    release26_11 = Release_26_11_Tests()
+    release26_11.RunAllTests()
+
+    release26_10 = Release_26_10_Tests()
+    release26_10.RunAllTests()
+
 
     release26_09 = Release_26_09_Tests()
     release26_09.RunAllTests()
